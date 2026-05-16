@@ -1,0 +1,8 @@
+{
+  "name": "coding-agent",
+  "version": "1.0.0",
+  "description": "A powerful coding agent skill for Claude Code — plan, implement, review and ship features end to end.",
+  "author": "openclaw-skiIIs",
+  "skills": ["skills/coding-agent"],
+  "hooks": ["hooks/hooks.json"]
+}
